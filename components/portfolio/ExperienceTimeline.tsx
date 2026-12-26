@@ -102,7 +102,10 @@ export default function ExperienceTimeline({
         aria-hidden="true"
         style={{ "--timeline-position": timelinePosition } as CSSProperties}
       >
-        <div className={styles.timelineTicks}>
+        <div
+          className={styles.timelineTicks}
+          style={{ "--timeline-tick-count": ticks.length } as CSSProperties}
+        >
           {ticks.map((index) => {
             const tickYear = FIRST_YEAR + index / MONTHS_PER_YEAR;
             const distance = Math.abs(tickYear - activeYear);

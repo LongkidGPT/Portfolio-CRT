@@ -1229,13 +1229,10 @@
   background: linear-gradient(270deg, #fff 24%, rgba(255, 255, 255, 0));
 }
 .aboutDesktopContact {
-  position: absolute;
-  z-index: 2;
-  top: 84.72%;
-  left: 16.8%;
   display: block;
-  width: 66.4%;
+  width: 100%;
   height: auto;
+  margin-top: clamp(28px, 3vw, 44px);
 }
 .aboutPage {
   display: none;
@@ -1402,7 +1399,7 @@
   position: absolute;
   inset: 9% 0 34%;
   display: grid;
-  grid-template-columns: repeat(169, 1fr);
+  grid-template-columns: repeat(var(--timeline-tick-count), minmax(0, 1fr));
   align-items: end;
   gap: 0;
 }

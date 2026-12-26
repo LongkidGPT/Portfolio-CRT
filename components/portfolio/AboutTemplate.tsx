@@ -62,18 +62,17 @@ export default function AboutTemplate() {
               <span aria-hidden="true" />
             </div>
             <AboutExperience desktop />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className={styles.aboutDesktopContact}
+              src={aboutImage("/kv/cases/about-contact.png", 1600)}
+              alt="Kid Long contact information"
+              width="5745"
+              height="918"
+              decoding="async"
+              loading="lazy"
+            />
           </section>
-
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            className={styles.aboutDesktopContact}
-            src={aboutImage("/kv/cases/about-contact.png", 1600)}
-            alt="Kid Long contact information"
-            width="5745"
-            height="918"
-            decoding="async"
-            loading="lazy"
-          />
         </div>
       </article>
 

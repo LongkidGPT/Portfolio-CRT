@@ -45,6 +45,10 @@ test("career ruler supports keyboard scrubbing", () => {
 test("timeline year labels align to their matching year ticks", () => {
   render(<AboutExperience />);
 
+  expect(document.querySelector('[style*="--timeline-tick-count"]')).toHaveStyle({
+    "--timeline-tick-count": "85",
+  });
+
   expect(document.querySelector('[data-timeline-year="2019"]')).toHaveStyle({
     "--year-position": "0%",
   });

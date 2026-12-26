@@ -197,6 +197,9 @@ test("about template links experience rows to the ruler and rebuilds the contact
     "src",
     "/kv/cases/about-contact.png",
   );
+  expect(document.querySelector('[data-about-layout="desktop-editable"] section[aria-labelledby="career-title"]')).toContainElement(
+    screen.getByRole("img", { name: "Kid Long contact information" }),
+  );
   expect(screen.getByRole("img", { name: "Kid Long visual designer portrait" })).toHaveAttribute(
     "src",
     "/kv/cases/about-crt.png",
