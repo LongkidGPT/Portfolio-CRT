@@ -206,7 +206,7 @@ test("about template links experience rows to the ruler and rebuilds the contact
   expect(screen.getAllByRole("slider", { name: "Career timeline" })).toHaveLength(2);
   expect(screen.getAllByRole("slider", { name: "Career timeline" })[0]).toHaveAttribute(
     "aria-valuenow",
-    "2014",
+    "2019",
   );
   expect(screen.getAllByRole("button", { name: "2023–2026 Anker Innovations" })).toHaveLength(2);
   expect(screen.getByRole("img", { name: "Kid Long mobile contact information" })).toHaveAttribute(

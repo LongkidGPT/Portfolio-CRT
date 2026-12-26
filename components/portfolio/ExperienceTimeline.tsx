@@ -4,7 +4,7 @@ import type { CSSProperties, KeyboardEvent, PointerEvent } from "react";
 import { useMemo, useRef, useState } from "react";
 import styles from "./portfolio.module.css";
 
-const FIRST_YEAR = 2012;
+const FIRST_YEAR = 2019;
 const LAST_YEAR = 2026;
 const VISIBLE_YEARS = 4;
 const MONTHS_PER_YEAR = 12;

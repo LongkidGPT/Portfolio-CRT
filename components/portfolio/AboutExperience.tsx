@@ -4,7 +4,7 @@ import { useState } from "react";
 import ExperienceTimeline from "./ExperienceTimeline";
 import styles from "./portfolio.module.css";
 
-const DEFAULT_YEAR = 2014;
+const DEFAULT_YEAR = 2019;
 
 const experiences = [
   {
@@ -24,28 +24,12 @@ const experiences = [
     role: "创意设计主管（带8人团队）",
   },
   {
-    start: 2018,
-    end: 2021,
-    years: "2018　–　2021",
-    label: "2018–2021 Extend",
+    start: 2019,
+    end: 2020,
+    years: "2019　–　2020",
+    label: "2019–2020 Extend",
     company: "熠思霆创意 Extend",
     role: "创意设计组长（带4人团队）",
-  },
-  {
-    start: 2015,
-    end: 2018,
-    years: "2015　–　2018",
-    label: "2015–2018 GREY-DPI",
-    company: "GREY-DPI (wpp)",
-    role: "资深视觉设计师",
-  },
-  {
-    start: 2012,
-    end: 2015,
-    years: "2012　–　2015",
-    label: "2012–2015 UNI Group",
-    company: "同立集团 UNI Group",
-    role: "视觉设计师",
   },
 ] as const;
 
