@@ -48,6 +48,16 @@ export interface CaseArtwork {
   alt: string;
   width: number;
   height: number;
+  desktopSlices?: readonly {
+    src: `/kv/cases/${string}`;
+    width: number;
+    height: number;
+  }[];
+  mobileSlices?: readonly {
+    src: `/kv/cases/${string}`;
+    width: number;
+    height: number;
+  }[];
   mobile: {
     src: `/kv/cases/${string}`;
     width: number;
@@ -161,14 +171,27 @@ export const PROJECTS = [
       ],
     },
     caseArtwork: {
-      src: "/kv/cases/project-overview-r4.png",
+      src: "/kv/cases/桌面端/project-overview-r5/overview.webp",
       alt: "Project overview case study",
       width: 5760,
       height: 8472,
+      desktopSlices: [
+        { src: "/kv/cases/桌面端/project-overview-r5/Slice-01.webp", width: 5760, height: 2200 },
+        { src: "/kv/cases/桌面端/project-overview-r5/Slice-02.webp", width: 5760, height: 2200 },
+        { src: "/kv/cases/桌面端/project-overview-r5/Slice-03.webp", width: 5760, height: 2200 },
+        { src: "/kv/cases/桌面端/project-overview-r5/Slice-04.webp", width: 5760, height: 1872 },
+      ],
+      mobileSlices: [
+        { src: "/kv/cases/移动端/project-overview-r5/Slice-01.webp", width: 2280, height: 1100 },
+        { src: "/kv/cases/移动端/project-overview-r5/Slice-02.webp", width: 2280, height: 1100 },
+        { src: "/kv/cases/移动端/project-overview-r5/Slice-03.webp", width: 2280, height: 1100 },
+        { src: "/kv/cases/移动端/project-overview-r5/Slice-04.webp", width: 2280, height: 1100 },
+        { src: "/kv/cases/移动端/project-overview-r5/Slice-05.webp", width: 2280, height: 995 },
+      ],
       mobile: {
-        src: "/kv/cases/project-overview-mobile-r4.png",
-        width: 4560,
-        height: 10790,
+        src: "/kv/cases/移动端/project-overview-r5/overview.webp",
+        width: 2280,
+        height: 5395,
       },
     },
     analyticsSections: [
@@ -242,6 +265,18 @@ export const PROJECTS = [
       alt: "Design logic case study",
       width: 5760,
       height: 22882,
+      desktopSlices: [
+        { src: "/kv/cases/桌面端/design-logic/Slice-44.webp", width: 3840, height: 3599 },
+        { src: "/kv/cases/桌面端/design-logic/Slice-45.webp", width: 3840, height: 4635 },
+        { src: "/kv/cases/桌面端/design-logic/Slice-46.webp", width: 3840, height: 4469 },
+        { src: "/kv/cases/桌面端/design-logic/Slice-47.webp", width: 3840, height: 2092 },
+      ],
+      mobileSlices: [
+        { src: "/kv/cases/移动端/design-logic/Slice-44.webp", width: 3840, height: 4546 },
+        { src: "/kv/cases/移动端/design-logic/Slice-45.webp", width: 3840, height: 5855 },
+        { src: "/kv/cases/移动端/design-logic/Slice-46.webp", width: 3840, height: 5645 },
+        { src: "/kv/cases/移动端/design-logic/Slice-47.webp", width: 3840, height: 2643 },
+      ],
       mobile: {
         src: "/kv/cases/design-logic-mobile.png",
         width: 4560,
@@ -319,14 +354,36 @@ export const PROJECTS = [
       { label: "OUTCOME", end: 1 },
     ],
     caseArtwork: {
-      src: "/kv/cases/brand-system.png",
+      src: "/kv/cases/桌面端/brand-system-r2/Slice-01.webp",
       alt: "Brand system case study",
       width: 3299,
       height: 32768,
+      desktopSlices: [
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-01.webp", width: 5760, height: 4367 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-02.webp", width: 5760, height: 6251 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-03.webp", width: 5760, height: 4933 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-04.webp", width: 5760, height: 8848 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-05.webp", width: 5760, height: 5792 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-06.webp", width: 5760, height: 9136 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-07.webp", width: 5760, height: 8272 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-08.webp", width: 5760, height: 5344 },
+        { src: "/kv/cases/桌面端/brand-system-r2/Slice-09.webp", width: 5760, height: 5580 },
+      ],
+      mobileSlices: [
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-01.webp", width: 2280, height: 2184 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-02.webp", width: 2280, height: 3126 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-03.webp", width: 2280, height: 2467 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-04.webp", width: 2280, height: 4424 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-05.webp", width: 2280, height: 2896 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-06.webp", width: 2280, height: 4568 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-07.webp", width: 2280, height: 4136 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-08.webp", width: 2280, height: 2672 },
+        { src: "/kv/cases/移动端/brand-system-r2/Slice-09.webp", width: 2280, height: 2790 },
+      ],
       mobile: {
-        src: "/kv/cases/brand-system-mobile.png",
-        width: 2618,
-        height: 32768,
+        src: "/kv/cases/移动端/brand-system-r2/Slice-01.webp",
+        width: 2280,
+        height: 2184,
       },
     },
     media: [
@@ -404,14 +461,44 @@ export const PROJECTS = [
       { label: "OUTCOME", end: 1 },
     ],
     caseArtwork: {
-      src: "/kv/cases/product-launch-r2.png",
+      src: "/kv/cases/桌面端/product-launch-r3/Slice-01.webp",
       alt: "Product launch case study",
       width: 2375,
       height: 32768,
+      desktopSlices: [
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-01.webp", width: 5760, height: 6770 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-02.webp", width: 5760, height: 3815 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-03.webp", width: 5760, height: 5933 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-04.webp", width: 5760, height: 5816 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-05.webp", width: 5760, height: 4179 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-06.webp", width: 5760, height: 6551 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-07.webp", width: 5760, height: 1919 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-08.webp", width: 5760, height: 5609 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-09.webp", width: 5760, height: 6416 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-10.webp", width: 5760, height: 12303 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-11.webp", width: 5760, height: 4373 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-12.webp", width: 5760, height: 9793 },
+        { src: "/kv/cases/桌面端/product-launch-r3/Slice-13.webp", width: 5760, height: 3869 },
+      ],
+      mobileSlices: [
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-01.webp", width: 2280, height: 3385 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-02.webp", width: 2280, height: 1908 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-03.webp", width: 2280, height: 2967 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-04.webp", width: 2280, height: 2908 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-05.webp", width: 2280, height: 2090 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-06.webp", width: 2280, height: 3276 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-07.webp", width: 2280, height: 960 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-08.webp", width: 2280, height: 2805 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-09.webp", width: 2280, height: 3208 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-10.webp", width: 2280, height: 6152 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-11.webp", width: 2280, height: 2187 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-12.webp", width: 2280, height: 4897 },
+        { src: "/kv/cases/移动端/product-launch-r3/Slice-13.webp", width: 2280, height: 1935 },
+      ],
       mobile: {
-        src: "/kv/cases/product-launch-mobile-r2.png",
-        width: 1887,
-        height: 32768,
+        src: "/kv/cases/移动端/product-launch-r3/Slice-01.webp",
+        width: 2280,
+        height: 3385,
       },
     },
     media: [
@@ -486,14 +573,32 @@ export const PROJECTS = [
       { label: "OUTCOME", end: 1 },
     ],
     caseArtwork: {
-      src: "/kv/cases/launch-event.png",
+      src: "/kv/cases/桌面端/launch-event-r2/Slice-01.webp",
       alt: "Launch event case study",
       width: 4786,
       height: 32768,
+      desktopSlices: [
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-01.webp", width: 5760, height: 4293 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-02.webp", width: 5760, height: 7218 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-03.webp", width: 5760, height: 3431 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-04.webp", width: 5760, height: 10192 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-05.webp", width: 5760, height: 5920 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-06.webp", width: 5760, height: 7648 },
+        { src: "/kv/cases/桌面端/launch-event-r2/Slice-07.webp", width: 5760, height: 3825 },
+      ],
+      mobileSlices: [
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-01.webp", width: 2280, height: 2147 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-02.webp", width: 2280, height: 3609 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-03.webp", width: 2280, height: 1716 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-04.webp", width: 2280, height: 5096 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-05.webp", width: 2280, height: 2960 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-06.webp", width: 2280, height: 3824 },
+        { src: "/kv/cases/移动端/launch-event-r2/Slice-07.webp", width: 2280, height: 1913 },
+      ],
       mobile: {
-        src: "/kv/cases/launch-event-mobile.png",
-        width: 3789,
-        height: 32768,
+        src: "/kv/cases/移动端/launch-event-r2/Slice-01.webp",
+        width: 2280,
+        height: 2147,
       },
     },
     media: [
